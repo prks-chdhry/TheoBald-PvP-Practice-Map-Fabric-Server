@@ -32,4 +32,4 @@ if [ ! -d server ]; then
 fi
 
 cd "$DIR/server"
-"$JAVA" -Xmx2G -jar server.jar nogui
+"$JAVA" -Xmx4G -jar server.jar nogui

@@ -9,5 +9,5 @@
 3. Download Fabric Api, Herobot annd ViaFabric
 4. Extract TheoBald Practice Map into world
 
-## Notes
+## Feature
 1. Allow Different Version of Minecraft Client to Connect to Practice Map
