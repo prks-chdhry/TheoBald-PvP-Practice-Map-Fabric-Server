@@ -15,7 +15,6 @@ if [ ! -d server ]; then
     cd "$DIR"
     mkdir server
     cd server
-    echo "eula=true" >> eula.txt
     curl -L -o server.jar https://meta.fabricmc.net/v2/versions/loader/1.21.11/0.20.1/1.1.2/server/jar
     
     cd "$DIR/server"
@@ -29,6 +28,10 @@ if [ ! -d server ]; then
     mkdir world
     cd world
     unzip "$HOME/Downloads/*Theobald*.zip"
+
+    cd "$DIR/server"
+    echo "eula=true" >> eula.txt
+    echo "difficulty=hard" >> server.properties
 fi
 
 cd "$DIR/server"
